@@ -1,4 +1,4 @@
-![Saim Khan — Computer Engineering, Wardha, India. Routes to four projects.](./assets/project-routes.svg)
+![Saim Khan — Computer Engineering, Wardha, India. Four project routes](./assets/project-routes.svg)
 
 <p align="center">
   <a href="https://github.com/saimkhanniyazi2005-ops/DocuMind-AI"><b>01 · Search</b></a> &nbsp; / &nbsp;
@@ -7,7 +7,19 @@
   <a href="https://github.com/saimkhanniyazi2005-ops/CloudSage-AI"><b>04 · Cloud</b></a>
 </p>
 
-I'm a final-year Computer Engineering student at **Bajaj Institute of Technology, Wardha**. I build tools for students and explore what happens behind the screen, from finding a paragraph in a college handbook to keeping a session active across devices.
+```console
+$ whoami
+Saim Khan • Final-year Computer Engineering student
+Bajaj Institute of Technology, Wardha
+
+$ cat focus.txt
+Building tools for students with Java, Python and React.
+Practicing data structures and algorithms in Java.
+```
+
+<p align="center">
+<img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" alt="Java" title="Java" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="Python" title="Python" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" alt="React" title="React" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/spring/spring-original.svg" alt="Spring" title="Spring" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" alt="Git" title="Git" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/terraform/terraform-original.svg" alt="Terraform" title="Terraform" />
+</p>
 
 **[Email me](mailto:saimkhanniyazi2005@gmail.com)** · [Browse my repositories](https://github.com/saimkhanniyazi2005-ops?tab=repositories)
 
@@ -15,7 +27,7 @@ I'm a final-year Computer Engineering student at **Bajaj Institute of Technology
 
 Pick a question to see how each project works.
 
-<details open>
+<details>
 <summary><b>01 &nbsp; 09:00 &nbsp; “Am I eligible for this placement drive?”</b></summary>
 
 ### [DocuMind-AI](https://github.com/saimkhanniyazi2005-ops/DocuMind-AI) · Document search
@@ -67,7 +79,16 @@ A Cloudflare Worker serves the task app and its API. Workers KV stores the tasks
 
 </details>
 
+## GitHub activity
+
+[![Public GitHub activity with an animated snake tracing the contribution calendar](./assets/activity.svg)](https://github.com/saimkhanniyazi2005-ops?tab=overview)
+
+<sub>Updated daily from GitHub · [View the workflow](https://github.com/saimkhanniyazi2005-ops/saimkhanniyazi2005-ops/actions/workflows/activity.yml)</sub>
+
 ## Java practice · One problem, two approaches
+
+> **LeetCode · Java** &nbsp; 🟢 1 easy problem synced &nbsp; · &nbsp; Arrays and hash tables  
+> <sub>Practice snapshot · 14 Dec 2026</sub>
 
 **[Two Sum](https://leetcode.com/problems/two-sum/)** &nbsp; Given `[3, 2, 4]` and a target of `6`, which two indices would you return?
 
@@ -108,7 +129,7 @@ A Cloudflare Worker serves the task app and its API. Workers KV stores the tasks
 </details>
 
 <details>
-<summary><b>GitHub activity</b></summary>
+<summary><b>More GitHub stats and streaks</b></summary>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=saimkhanniyazi2005-ops&show_icons=true&theme=radical&hide_border=true" width="48%" />
