@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="164" viewBox="0 0 1080 164"><title>LeetCode problems solved by difficulty</title><rect width="1080" height="164" rx="20" fill="#0d1b2c"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="350" viewBox="0 0 1080 350"><title>LeetCode problems solved by difficulty</title><rect width="1080" height="350" rx="20" fill="#0c1128"/>
 <text x="40" y="76" fill="#f9fafc" font-family="Arial,sans-serif" font-size="34" font-weight="600">LeetCode</text>
 <text x="40" y="111" fill="#a8c1dc" font-family="Arial,sans-serif" font-size="21" font-weight="600">@KbOKLrWMhC</text>
 <path d="M296 38v88" stroke="#304256"/>
@@ -13,4 +13,7 @@
 <path d="M866 38v88" stroke="#304256"/>
 <text x="900" y="79" fill="#ff8897" font-family="Arial,sans-serif" font-size="42" font-weight="600">0</text>
 <text x="900" y="115" fill="#bfd3e9" font-family="Arial,sans-serif" font-size="22" font-weight="600">Hard</text>
+<text x="40" y="175" fill="#a59afc" font-family="Arial,sans-serif" font-size="17" font-weight="600">RECENTLY ACCEPTED</text>
+<text x="40" y="219" fill="#cbe8ff" font-family="Arial,sans-serif" font-size="22" font-weight="600">✓   Two Sum</text>
+<text x="40" y="263" fill="#cbe8ff" font-family="Arial,sans-serif" font-size="22" font-weight="600">✓   Palindrome Number</text>
 </svg>
