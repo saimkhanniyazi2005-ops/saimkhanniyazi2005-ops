@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="208" viewBox="0 0 600 208">
+<title>Dragon of North · Manage sign-ins across devices</title>
+<defs><linearGradient id="bg"><stop stop-color="#0c1128"/><stop offset="1" stop-color="#17213a"/></linearGradient></defs>
+<rect width="600" height="208" rx="20" fill="url(#bg)"/>
+<g font-family="monospace" font-size="18" fill="#ffb776" font-weight="bold"><text x="30" y="44">03  /  14:00</text><text x="30" y="177">JAVA  /  SPRING BOOT</text></g>
+<g font-family="Arial,sans-serif"><text x="28" y="97" font-size="39" font-weight="bold" fill="#f4f8ff">Dragon of North</text><text x="30" y="132" font-size="23" fill="#ced9ec">Manage sign-ins across devices</text></g>
+<g transform="translate(438 42)" stroke="#ffb776" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="5"><circle cx="62" cy="62" r="81" stroke-width="1" stroke-opacity=".34" fill="#ffb776" fill-opacity=".045"/><path d="M62 11Q83 26 106 28V55Q106 89 62 111Q18 89 18 55V28Q41 26 62 11Z M43 58l13 13 27-29"/></g>
+</svg>
