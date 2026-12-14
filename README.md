@@ -21,11 +21,16 @@ Practicing data structures and algorithms in Java.
 <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" alt="Java" title="Java" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="Python" title="Python" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" alt="React" title="React" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/spring/spring-original.svg" alt="Spring" title="Spring" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" alt="Git" title="Git" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/terraform/terraform-original.svg" alt="Terraform" title="Terraform" />
 </p>
 
-**[Email me](mailto:saimkhanniyazi2005@gmail.com)** · [Browse my repositories](https://github.com/saimkhanniyazi2005-ops?tab=repositories)
+**[Hiring? Get in touch](mailto:saimkhanniyazi2005@gmail.com)** · [Browse my repositories](https://github.com/saimkhanniyazi2005-ops?tab=repositories)
 
 ## A day on campus, in four projects
 
-Pick a question to see how each project works.
+| [CampusConnect](https://github.com/saimkhanniyazi2005-ops/three-tier-student-management-system) | [Dragon of North](https://github.com/saimkhanniyazi2005-ops/dragon-of-north) |
+| :--- | :--- |
+| [![CampusConnect dashboard in dark mode](https://raw.githubusercontent.com/saimkhanniyazi2005-ops/three-tier-student-management-system/main/docs/screenshots/desktop-dark.png)](https://github.com/saimkhanniyazi2005-ops/three-tier-student-management-system) | [![Dragon of North account creation screen](https://raw.githubusercontent.com/saimkhanniyazi2005-ops/dragon-of-north/master/images/img.png)](https://github.com/saimkhanniyazi2005-ops/dragon-of-north) |
+| Student records · React and Express | Account security · Java and Spring Boot |
+
+Open a question to see how the project works.
 
 <details>
 <summary><b>01 &nbsp; 09:00 &nbsp; “Am I eligible for this placement drive?”</b></summary>
@@ -79,17 +84,40 @@ A Cloudflare Worker serves the task app and its API. Workers KV stores the tasks
 
 </details>
 
+## My developer journey
+
+One problem I know well as a student is looking up placement rules. Finding one rule in a college handbook can take longer than reading the rule itself. That’s the question behind [DocuMind-AI](https://github.com/saimkhanniyazi2005-ops/DocuMind-AI). My other projects explore how to manage records, handle sign-ins and deploy a student app.
+
+### Milestones
+
+- **Document search** · [Explore the retrieval pipeline](https://github.com/saimkhanniyazi2005-ops/DocuMind-AI#readme) that connects questions to passages in college PDFs.
+- **Cloud deployment** · [Inspect the Terraform setup](https://github.com/saimkhanniyazi2005-ops/CloudSage-AI#readme) for a task manager on Cloudflare Workers.
+- **Profile automation** · [See the scheduled jobs](https://github.com/saimkhanniyazi2005-ops/saimkhanniyazi2005-ops/actions) that turn public activity into the charts below.
+
+<details>
+<summary><b>My learning roadmap</b> · What I’m practicing next</summary>
+
+| Area | Next exercise |
+| --- | --- |
+| Java and DSA | Solve the same array problem with nested loops and a hash map. Compare time and memory. |
+| Spring Boot | Write a test for signing out of one device while a second session stays active. |
+| AI search | Compare results for “backlogs” and “academic arrears” on the same handbook. |
+
+</details>
+
 ## GitHub activity
 
-[![Public GitHub activity with an animated snake tracing the contribution calendar](./assets/activity.svg)](https://github.com/saimkhanniyazi2005-ops?tab=overview)
+[![GitHub activity, animated contribution calendar and 3D skyline](./assets/activity.svg)](https://github.com/saimkhanniyazi2005-ops?tab=overview)
 
 <sub>Updated daily from GitHub · [View the workflow](https://github.com/saimkhanniyazi2005-ops/saimkhanniyazi2005-ops/actions/workflows/activity.yml)</sub>
 
-## Java practice · One problem, two approaches
+## LeetCode · Recent solutions
 
 [![LeetCode progress for KbOKLrWMhC by difficulty](./assets/leetcode.svg)](https://leetcode.com/u/KbOKLrWMhC/)
 
 <sub>[LeetCode profile](https://leetcode.com/u/KbOKLrWMhC/) · [Checks for updates every six hours](https://github.com/saimkhanniyazi2005-ops/saimkhanniyazi2005-ops/actions/workflows/leetcode.yml)</sub>
+
+### Java challenge · One problem, two approaches
 
 **[Two Sum](https://leetcode.com/problems/two-sum/)** &nbsp; Given `[3, 2, 4]` and a target of `6`, which two indices would you return?
 
@@ -104,6 +132,12 @@ A Cloudflare Worker serves the task app and its API. Workers KV stores the tasks
 | Look up the missing value in a hash map before storing the current index | O(n) on average | O(n) |
 
 </details>
+
+## Work with me
+
+I'm open to software development internships and entry-level roles, especially in Java backend development and applied AI.
+
+**[Email me about a role](mailto:saimkhanniyazi2005@gmail.com?subject=Software%20development%20opportunity)** · [Explore all projects](https://github.com/saimkhanniyazi2005-ops?tab=repositories) · [LeetCode](https://leetcode.com/u/KbOKLrWMhC/)
 
 <details>
 <summary><b>Tools I work with</b></summary>
