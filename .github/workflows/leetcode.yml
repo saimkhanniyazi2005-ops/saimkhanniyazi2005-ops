@@ -16,16 +16,19 @@ jobs:
       - name: Read public counts and validate before replacing the card
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error --max-time 25 -H 'Content-Type: application/json' -H 'Referer: https://leetcode.com/u/KbOKLrWMhC/' --data '{"query":"query($username:String!){matchedUser(username:$username){username submitStatsGlobal{acSubmissionNum{difficulty count}}}}","variables":{"username":"KbOKLrWMhC"}}' https://leetcode.com/graphql/ > stats.json
+          curl --fail --silent --show-error --max-time 25 -H 'Content-Type: application/json' -H 'Referer: https://leetcode.com/u/KbOKLrWMhC/' --data '{"query":"query($username:String!){recentAcSubmissionList(username:$username,limit:12){title titleSlug} matchedUser(username:$username){username submitStatsGlobal{acSubmissionNum{difficulty count}}}}","variables":{"username":"KbOKLrWMhC"}}' https://leetcode.com/graphql/ > stats.json
           python3 - <<'PY' > leetcode.svg
           import json
-          user = json.load(open("stats.json"))["data"]["matchedUser"]
+          from html import escape
+          data = json.load(open("stats.json"))["data"]
+          user = data["matchedUser"]
+          recent = list({item["title"]:None for item in data["recentAcSubmissionList"]})[:3]
           assert user["username"].lower() == "kboklrwmhc"
           stats = {v["difficulty"]:v["count"] for v in user["submitStatsGlobal"]["acSubmissionNum"]}
           labels = ["All","Easy","Medium","Hard"]
           values = [stats[k] for k in labels]
           assert all(type(v) is int and v>=0 for v in values) and values[0]==sum(values[1:])
-          print('<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="164" viewBox="0 0 1080 164"><title>LeetCode problems solved by difficulty</title><rect width="1080" height="164" rx="20" fill="#0d1b2c"/>')
+          print('<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="350" viewBox="0 0 1080 350"><title>LeetCode problems solved by difficulty</title><rect width="1080" height="350" rx="20" fill="#0c1128"/>')
           def text(x,y,t,c,size):
               print(f'<text x="{x}" y="{y}" fill="{c}" font-family="Arial,sans-serif" font-size="{size}" font-weight="600">{t}</text>')
           text(40,76,'LeetCode','#f9fafc',34)
@@ -35,9 +38,12 @@ jobs:
               print(f'<path d="M{x-34} 38v88" stroke="#304256"/>')
               text(x,79,n,color,42)
               text(x,115,label,'#bfd3e9',22)
+          text(40,175,'RECENTLY ACCEPTED','#a59afc',17)
+          for i,title in enumerate(recent):
+              text(40,219+i*44,'✓   '+escape(title[:72]),'#cbe8ff',22)
           print('</svg>')
           PY
-      - name: Publish only when counts change
+      - name: Publish only when progress changes
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
