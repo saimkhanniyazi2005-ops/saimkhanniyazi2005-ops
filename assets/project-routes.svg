@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 310" width="1080" height="310" role="img" aria-labelledby="title">
+<title id="title">Saim Khan · Computer Engineering · Wardha, India. Four routes through my projects.</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#0b1727"/><stop offset="1" stop-color="#172c41"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.15" fill="#bad8fc" opacity=".13"/></pattern>
+</defs>
+<rect width="1080" height="310" rx="24" fill="url(#bg)"/>
+<rect x="460" width="600" height="310" fill="url(#dots)"/>
+<g font-family="monospace" font-size="17" fill="#72ead2" letter-spacing="2">
+<text x="52" y="65">WARDHA / INDIA</text>
+<text x="52" y="256" fill="#b6cbe4" letter-spacing="1">JAVA  +  PYTHON  +  JAVASCRIPT</text>
+</g>
+<g font-family="Arial, sans-serif" fill="#f4f8ff">
+<text x="48" y="151" font-size="79" font-weight="700" letter-spacing="-3">Saim Khan</text>
+<text x="52" y="199" font-size="26" fill="#d1e2f6">Computer Engineering</text></g>
+<g stroke="#62e6cb" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M500 137 H540 L624 53 H770"/><circle cx="715" cy="53" r="6" fill="#132437" stroke-width="3"/><circle cx="770" cy="53" r="9" fill="#132437"/><circle cx="770" cy="53" r="3" fill="#62e6cb" stroke="none"/></g>
+<text x="800" y="60" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#62e6cb">DocuMind-AI</text>
+<g stroke="#8dbeff" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M500 149 H564 L592 121 H770"/><circle cx="715" cy="121" r="6" fill="#132437" stroke-width="3"/><circle cx="770" cy="121" r="9" fill="#132437"/><circle cx="770" cy="121" r="3" fill="#8dbeff" stroke="none"/></g>
+<text x="800" y="128" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#8dbeff">CampusConnect</text>
+<g stroke="#ffb776" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M500 161 H588 L616 189 H770"/><circle cx="715" cy="189" r="6" fill="#132437" stroke-width="3"/><circle cx="770" cy="189" r="9" fill="#132437"/><circle cx="770" cy="189" r="3" fill="#ffb776" stroke="none"/></g>
+<text x="800" y="196" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffb776">Dragon of North</text>
+<g stroke="#dfacff" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M500 173 H540 L624 257 H770"/><circle cx="715" cy="257" r="6" fill="#132437" stroke-width="3"/><circle cx="770" cy="257" r="9" fill="#132437"/><circle cx="770" cy="257" r="3" fill="#dfacff" stroke="none"/></g>
+<text x="800" y="264" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#dfacff">CloudSage-AI</text>
+<circle cx="494" cy="155" r="33" fill="#102033" stroke="#e7f3ff" stroke-width="4"/>
+<text x="494" y="163" fill="#f0f6ff" text-anchor="middle" font-family="monospace" font-size="22" font-weight="bold">SK</text>
+</svg>
