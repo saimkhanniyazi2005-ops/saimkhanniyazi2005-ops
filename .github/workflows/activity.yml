@@ -25,9 +25,9 @@ jobs:
           cal = u['contributionsCollection']['contributionCalendar']
           weeks = cal['weeks'][-53:]
           colors = ['#21344a','#215e60','#238f81','#42caa7','#8df5cb']
-          out = ['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="294" viewBox="0 0 1080 294">',
+          out = ['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="625" viewBox="0 0 1080 625">',
           '<style>@keyframes glide{to{stroke-dashoffset:-1000}} .snake{animation:glide 32s linear infinite} @media(prefers-reduced-motion:reduce){.snake{display:none}}</style>',
-          '<rect width="1080" height="294" rx="20" fill="#0d1b2c"/>']
+          '<rect width="1080" height="625" rx="20" fill="#0c1128"/>']
           def label(x,y,t,size=18,c='#a8c1dc'):
               out.append(f'<text x="{x}" y="{y}" font-family="Arial,sans-serif" font-size="{size}" fill="{c}">{t}</text>')
           for x,name,v in [(35,'Contributions · past year',cal['totalContributions']),(430,'Public repositories',u['repositories']['totalCount']),(795,'Followers',u['followers']['totalCount'])]:
@@ -53,6 +53,19 @@ jobs:
           path=' '.join(f'{x},{y}' for x,y in trail)
           for k,c in enumerate(['#167b80','#299b9a','#3fc6ae','#6decd1','#a6ffe3','#ffffff']):
               out.append(f'<polygon points="{path}" pathLength="1000" fill="none" stroke="{c}" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 997" stroke-dashoffset="0" class="snake" style="animation-delay:-{4+k*.20}s"/>')
+          label(35,344,'Contribution skyline',26,'#e0eaff')
+          label(745,343,'Height tracks daily activity',19)
+          for widx,w in enumerate(weeks):
+              for d in w['contributionDays']:
+                  j=d['weekday']
+                  x=140+widx*17-j*17
+                  y=430+widx*2+j*8
+                  count=d['contributionCount']
+                  h=3+min(63,7*count)
+                  top=['#263355','#7c6abf','#997cfa','#57c7e7','#5af4ea'][min(count,4)]
+                  left,right=('#423489','#246680') if count else ('#1b2241','#192740')
+                  for pts,col in [(f'0,0 16,2 16,{h+2} 0,{h}',left),(f'16,2 32,-5 32,{h-5} 16,{h+2}',right),('0,0 16,-7 32,-5 16,2',top)]:
+                      out.append(f'<polygon transform="translate({x} {y-h})" points="{pts}" fill="{col}"/>')
           print(''.join(out)+'</svg>')
           PY
           endpoint="repos/$GITHUB_REPOSITORY/contents/assets/activity.svg"
