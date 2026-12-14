@@ -87,8 +87,9 @@ A Cloudflare Worker serves the task app and its API. Workers KV stores the tasks
 
 ## Java practice · One problem, two approaches
 
-> **LeetCode · Java** &nbsp; 🟢 1 easy problem synced &nbsp; · &nbsp; Arrays and hash tables  
-> <sub>Practice snapshot · 14 Dec 2026</sub>
+[![LeetCode progress for KbOKLrWMhC by difficulty](./assets/leetcode.svg)](https://leetcode.com/u/KbOKLrWMhC/)
+
+<sub>[LeetCode profile](https://leetcode.com/u/KbOKLrWMhC/) · [Checks for updates every six hours](https://github.com/saimkhanniyazi2005-ops/saimkhanniyazi2005-ops/actions/workflows/leetcode.yml)</sub>
 
 **[Two Sum](https://leetcode.com/problems/two-sum/)** &nbsp; Given `[3, 2, 4]` and a target of `6`, which two indices would you return?
 
