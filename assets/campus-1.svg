@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="208" viewBox="0 0 600 208">
+<title>DocuMind-AI · Search college handbooks</title>
+<defs><linearGradient id="bg"><stop stop-color="#0c1128"/><stop offset="1" stop-color="#17213a"/></linearGradient></defs>
+<rect width="600" height="208" rx="20" fill="url(#bg)"/>
+<g font-family="monospace" font-size="18" fill="#62e6cb" font-weight="bold"><text x="30" y="44">01  /  09:00</text><text x="30" y="177">PYTHON  /  QDRANT</text></g>
+<g font-family="Arial,sans-serif"><text x="28" y="97" font-size="39" font-weight="bold" fill="#f4f8ff">DocuMind-AI</text><text x="30" y="132" font-size="23" fill="#ced9ec">Search college handbooks</text></g>
+<g transform="translate(438 42)" stroke="#62e6cb" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="5"><circle cx="62" cy="62" r="81" stroke-width="1" stroke-opacity=".34" fill="#62e6cb" fill-opacity=".045"/><path d="M20 25h46l20 20v55H20z M65 25v22h21 M34 53h18 M34 67h11 M34 81h8"/><circle cx="79" cy="79" r="23" fill="#101933"/><path d="M96 96l15 15"/></g>
+</svg>
