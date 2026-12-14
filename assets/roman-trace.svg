@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="242" viewBox="0 0 1080 242">
+<title>XIV read from right to left. Add five, subtract one, then add ten to get fourteen.</title>
+<style>text{font-family:Arial,sans-serif} .mono{font-family:monospace} @keyframes pulse{0%,28%{opacity:1}34%,98%{opacity:.22}} @media(prefers-reduced-motion:no-preference){.frame{animation:pulse 6s infinite}}</style>
+<rect width="1080" height="242" rx="22" fill="#0c1128"/>
+<text x="40" y="53" fill="#85e9db" font-size="19" class="mono">JAVA  /  01</text>
+<text x="38" y="131" fill="#f8faff" font-size="68" font-weight="bold">XIV</text>
+<text x="40" y="189" fill="#b6cbe4" font-size="22">Read right to left</text>
+<g transform="translate(282 32)"><rect class="frame" width="237" height="178" rx="16" stroke="#62e6cb" stroke-width="2.5" fill="#62e6cb" fill-opacity=".06" style="animation-delay:-0s"/>
+<text x="21" y="39" fill="#62e6cb" font-size="18" class="mono">STEP 01</text>
+<text x="21" y="91" font-size="33" fill="#ffffff" font-weight="bold">V  +5</text>
+<path d="M21 111H215" stroke="#435171"/><text x="21" y="151" fill="#c6d6ec" font-size="23">Total</text><text x="215" y="152" font-size="31" fill="#62e6cb" text-anchor="end" font-weight="bold">5</text></g><g transform="translate(542 32)"><rect class="frame" width="237" height="178" rx="16" stroke="#ffb776" stroke-width="2.5" fill="#ffb776" fill-opacity=".06" style="animation-delay:-4s"/>
+<text x="21" y="39" fill="#ffb776" font-size="18" class="mono">STEP 02</text>
+<text x="21" y="91" font-size="33" fill="#ffffff" font-weight="bold">I  −1</text>
+<path d="M21 111H215" stroke="#435171"/><text x="21" y="151" fill="#c6d6ec" font-size="23">Total</text><text x="215" y="152" font-size="31" fill="#ffb776" text-anchor="end" font-weight="bold">4</text></g><g transform="translate(802 32)"><rect class="frame" width="237" height="178" rx="16" stroke="#dfacff" stroke-width="2.5" fill="#dfacff" fill-opacity=".06" style="animation-delay:-2s"/>
+<text x="21" y="39" fill="#dfacff" font-size="18" class="mono">STEP 03</text>
+<text x="21" y="91" font-size="33" fill="#ffffff" font-weight="bold">X  +10</text>
+<path d="M21 111H215" stroke="#435171"/><text x="21" y="151" fill="#c6d6ec" font-size="23">Total</text><text x="215" y="152" font-size="31" fill="#dfacff" text-anchor="end" font-weight="bold">14</text></g></svg>
