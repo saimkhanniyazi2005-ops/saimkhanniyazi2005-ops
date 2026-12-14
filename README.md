@@ -1,36 +1,26 @@
 ![Saim Khan — Computer Engineering, Wardha, India. Four project routes](./assets/project-routes.svg)
 
 <p align="center">
-  <a href="https://github.com/saimkhanniyazi2005-ops/DocuMind-AI"><b>01 · Search</b></a> &nbsp; / &nbsp;
-  <a href="https://github.com/saimkhanniyazi2005-ops/three-tier-student-management-system"><b>02 · Campus</b></a> &nbsp; / &nbsp;
-  <a href="https://github.com/saimkhanniyazi2005-ops/dragon-of-north"><b>03 · Sessions</b></a> &nbsp; / &nbsp;
-  <a href="https://github.com/saimkhanniyazi2005-ops/CloudSage-AI"><b>04 · Cloud</b></a>
+  <b>Final-year Computer Engineering student at Bajaj Institute of Technology, Wardha</b><br/>
+  I build Java backends and search tools that help students find answers in college documents.
 </p>
-
-```console
-$ whoami
-Saim Khan • Final-year Computer Engineering student
-Bajaj Institute of Technology, Wardha
-
-$ cat focus.txt
-Building tools for students with Java, Python and React.
-Practicing data structures and algorithms in Java.
-```
 
 <p align="center">
-<img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" alt="Java" title="Java" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="Python" title="Python" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" alt="React" title="React" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/spring/spring-original.svg" alt="Spring" title="Spring" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" alt="Git" title="Git" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/terraform/terraform-original.svg" alt="Terraform" title="Terraform" />
+  <a href="mailto:saimkhanniyazi2005@gmail.com?subject=Software%20development%20opportunity"><b>Contact me</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/saimkhanniyazi2005-ops?tab=repositories">Repositories</a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/KbOKLrWMhC/">LeetCode</a> &nbsp; · &nbsp;
+  <a href="#github-activity">Activity</a>
 </p>
-
-**[Hiring? Get in touch](mailto:saimkhanniyazi2005@gmail.com)** · [Browse my repositories](https://github.com/saimkhanniyazi2005-ops?tab=repositories)
 
 ## A day on campus, in four projects
 
-| [CampusConnect](https://github.com/saimkhanniyazi2005-ops/three-tier-student-management-system) | [Dragon of North](https://github.com/saimkhanniyazi2005-ops/dragon-of-north) |
-| :--- | :--- |
-| [![CampusConnect dashboard in dark mode](https://raw.githubusercontent.com/saimkhanniyazi2005-ops/three-tier-student-management-system/main/docs/screenshots/desktop-dark.png)](https://github.com/saimkhanniyazi2005-ops/three-tier-student-management-system) | [![Dragon of North account creation screen](https://raw.githubusercontent.com/saimkhanniyazi2005-ops/dragon-of-north/master/images/img.png)](https://github.com/saimkhanniyazi2005-ops/dragon-of-north) |
-| Student records · React and Express | Account security · Java and Spring Boot |
+| [![DocuMind-AI · Search college handbooks](./assets/campus-1.svg)](https://github.com/saimkhanniyazi2005-ops/DocuMind-AI) | [![CampusConnect · Manage student records](./assets/campus-2.svg)](https://github.com/saimkhanniyazi2005-ops/three-tier-student-management-system) |
+| :---: | :---: |
+| [Explore text chunking tests ↗](https://github.com/saimkhanniyazi2005-ops/DocuMind-AI/blob/main/tests/test_chunker.py) | [Inspect the MCP server ↗](https://github.com/saimkhanniyazi2005-ops/three-tier-student-management-system/blob/main/mcp-server/index.js) |
+| [![Dragon of North · Manage sign-ins across devices](./assets/campus-3.svg)](https://github.com/saimkhanniyazi2005-ops/dragon-of-north) | [![CloudSage-AI · Deploy a serverless task app](./assets/campus-4.svg)](https://github.com/saimkhanniyazi2005-ops/CloudSage-AI) |
+| [Read the k6 load test ↗](https://github.com/saimkhanniyazi2005-ops/dragon-of-north/blob/master/load_tests/auth-load-test.js) | [View Terraform resources ↗](https://github.com/saimkhanniyazi2005-ops/CloudSage-AI/blob/main/terraform/main.tf) |
 
-Open a question to see how the project works.
+### Behind the projects
 
 <details>
 <summary><b>01 &nbsp; 09:00 &nbsp; “Am I eligible for this placement drive?”</b></summary>
@@ -84,15 +74,29 @@ A Cloudflare Worker serves the task app and its API. Workers KV stores the tasks
 
 </details>
 
+<details>
+<summary><b>Interface gallery</b> · CampusConnect and Dragon of North</summary>
+
+| [CampusConnect](https://github.com/saimkhanniyazi2005-ops/three-tier-student-management-system) | [Dragon of North](https://github.com/saimkhanniyazi2005-ops/dragon-of-north) |
+| :--- | :--- |
+| [![CampusConnect dashboard in dark mode](https://raw.githubusercontent.com/saimkhanniyazi2005-ops/three-tier-student-management-system/main/docs/screenshots/desktop-dark.png)](https://github.com/saimkhanniyazi2005-ops/three-tier-student-management-system) | [![Dragon of North account creation screen](https://raw.githubusercontent.com/saimkhanniyazi2005-ops/dragon-of-north/master/images/img.png)](https://github.com/saimkhanniyazi2005-ops/dragon-of-north) |
+| Student records · React and Express | Account security · Java and Spring Boot |
+
+</details>
+
 ## My developer journey
 
-One problem I know well as a student is looking up placement rules. Finding one rule in a college handbook can take longer than reading the rule itself. That’s the question behind [DocuMind-AI](https://github.com/saimkhanniyazi2005-ops/DocuMind-AI). My other projects explore how to manage records, handle sign-ins and deploy a student app.
+```console
+$ whoami
+Saim Khan • Computer Engineering • Wardha, India
 
-### Milestones
+$ cat learning.md
+Java arrays and hash maps → Spring Boot sessions → Document search
+```
 
-- **Document search** · [Explore the retrieval pipeline](https://github.com/saimkhanniyazi2005-ops/DocuMind-AI#readme) that connects questions to passages in college PDFs.
-- **Cloud deployment** · [Inspect the Terraform setup](https://github.com/saimkhanniyazi2005-ops/CloudSage-AI#readme) for a task manager on Cloudflare Workers.
-- **Profile automation** · [See the scheduled jobs](https://github.com/saimkhanniyazi2005-ops/saimkhanniyazi2005-ops/actions) that turn public activity into the charts below.
+<p align="center">
+<img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" alt="Java" title="Java" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="Python" title="Python" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" alt="React" title="React" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/spring/spring-original.svg" alt="Spring" title="Spring" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" alt="Git" title="Git" /> &nbsp; <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/terraform/terraform-original.svg" alt="Terraform" title="Terraform" />
+</p>
 
 <details>
 <summary><b>My learning roadmap</b> · What I’m practicing next</summary>
@@ -105,11 +109,49 @@ One problem I know well as a student is looking up placement rules. Finding one 
 
 </details>
 
+<details>
+<summary><b>Tools I work with</b></summary>
+
+**Languages & Frameworks:**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+
+**AI & Data:**
+![RAG](https://img.shields.io/badge/RAG-Retrieval_Augmented_Gen-blue?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-Prompt_Engineering-green?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+**Tools & Databases:**
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+</details>
+
 ## GitHub activity
 
 [![GitHub activity, animated contribution calendar and 3D skyline](./assets/activity.svg)](https://github.com/saimkhanniyazi2005-ops?tab=overview)
 
 <sub>Updated daily from GitHub · [View the workflow](https://github.com/saimkhanniyazi2005-ops/saimkhanniyazi2005-ops/actions/workflows/activity.yml)</sub>
+
+<details>
+<summary><b>More GitHub stats and streaks</b></summary>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=saimkhanniyazi2005-ops&show_icons=true&theme=radical&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saimkhanniyazi2005-ops&layout=compact&theme=radical&hide_border=true" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saimkhanniyazi2005-ops&theme=radical&hide_border=true" alt="GitHub Streak" />
+</p>
+
+</details>
 
 ## LeetCode · Recent solutions
 
@@ -138,44 +180,6 @@ One problem I know well as a student is looking up placement rules. Finding one 
 I'm open to software development internships and entry-level roles, especially in Java backend development and applied AI.
 
 **[Email me about a role](mailto:saimkhanniyazi2005@gmail.com?subject=Software%20development%20opportunity)** · [Explore all projects](https://github.com/saimkhanniyazi2005-ops?tab=repositories) · [LeetCode](https://leetcode.com/u/KbOKLrWMhC/)
-
-<details>
-<summary><b>Tools I work with</b></summary>
-
-**Languages & Frameworks:**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-
-**AI & Data:**
-![RAG](https://img.shields.io/badge/RAG-Retrieval_Augmented_Gen-blue?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-Prompt_Engineering-green?style=for-the-badge)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-**Tools & Databases:**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>More GitHub stats and streaks</b></summary>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saimkhanniyazi2005-ops&show_icons=true&theme=radical&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saimkhanniyazi2005-ops&layout=compact&theme=radical&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saimkhanniyazi2005-ops&theme=radical&hide_border=true" alt="GitHub Streak" />
-</p>
-
-</details>
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=saimkhanniyazi2005-ops&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
