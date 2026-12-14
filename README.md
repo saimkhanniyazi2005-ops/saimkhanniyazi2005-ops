@@ -2,13 +2,14 @@
 
 <p align="center">
   <b>Final-year Computer Engineering student at Bajaj Institute of Technology, Wardha</b><br/>
-  I build Java backends and search tools that help students find answers in college documents.
+  I build Java backends and document search tools. I’m looking for internships and entry-level software roles.
 </p>
 
 <p align="center">
   <a href="mailto:saimkhanniyazi2005@gmail.com?subject=Software%20development%20opportunity"><b>Contact me</b></a> &nbsp; · &nbsp;
   <a href="https://github.com/saimkhanniyazi2005-ops?tab=repositories">Repositories</a> &nbsp; · &nbsp;
   <a href="https://leetcode.com/u/KbOKLrWMhC/">LeetCode</a> &nbsp; · &nbsp;
+  <a href="#java-lab"><b>Try the Java lab</b></a> &nbsp; · &nbsp;
   <a href="#github-activity">Activity</a>
 </p>
 
@@ -81,6 +82,47 @@ A Cloudflare Worker serves the task app and its API. Workers KV stores the tasks
 | :--- | :--- |
 | [![CampusConnect dashboard in dark mode](https://raw.githubusercontent.com/saimkhanniyazi2005-ops/three-tier-student-management-system/main/docs/screenshots/desktop-dark.png)](https://github.com/saimkhanniyazi2005-ops/three-tier-student-management-system) | [![Dragon of North account creation screen](https://raw.githubusercontent.com/saimkhanniyazi2005-ops/dragon-of-north/master/images/img.png)](https://github.com/saimkhanniyazi2005-ops/dragon-of-north) |
 | Student records · React and Express | Account security · Java and Spring Boot |
+
+</details>
+
+## Java lab
+
+### Why does XIV equal 14?
+
+[![Read XIV from right to left. V adds 5, I subtracts 1 and X adds 10, giving 14.](./assets/roman-trace.svg)](https://github.com/saimkhanniyazi2005-ops/saimkhanniyazi2005-ops/blob/main/examples/RomanTrace.java)
+
+The **I** comes before a larger symbol, **V**, so it takes one away. The **X** comes before a smaller symbol, **I**, so it adds ten.
+
+[**Read the Java code**](https://github.com/saimkhanniyazi2005-ops/saimkhanniyazi2005-ops/blob/main/examples/RomanTrace.java) · [Download RomanTrace.java](https://raw.githubusercontent.com/saimkhanniyazi2005-ops/saimkhanniyazi2005-ops/main/examples/RomanTrace.java)
+
+<details>
+<summary><b>Try it locally</b> · Convert a number or run the tests</summary>
+
+With JDK 17 or newer, open a terminal in the folder containing the downloaded file. No build tools are needed.
+
+```sh
+java RomanTrace.java XIV
+java RomanTrace.java 2026
+java RomanTrace.java --test
+```
+
+The first command prints a running total. The second gives `MMXXVI`. The test converts every integer from 1 through 3,999 to Roman numerals and back, checks two reference examples and rejects six invalid inputs.
+
+</details>
+
+### Two Sum · One problem, two approaches
+
+In [Two Sum](https://leetcode.com/problems/two-sum/), given `[3, 2, 4]` and a target of `6`, which two indices would you return?
+
+<details>
+<summary>Reveal the answer and the trade-off</summary>
+
+**`[1, 2]`** because the values at those indices are 2 and 4. The first 3 needs another 3 at a different index.
+
+| Approach | Time | Extra space |
+| --- | --- | --- |
+| Check every pair with two loops | O(n²) | O(1) |
+| Look up the missing value in a hash map before storing the current index | O(n) on average | O(n) |
 
 </details>
 
@@ -159,25 +201,9 @@ Java arrays and hash maps → Spring Boot sessions → Document search
 
 <sub>[LeetCode profile](https://leetcode.com/u/KbOKLrWMhC/) · [Checks for updates every six hours](https://github.com/saimkhanniyazi2005-ops/saimkhanniyazi2005-ops/actions/workflows/leetcode.yml)</sub>
 
-### Java challenge · One problem, two approaches
-
-**[Two Sum](https://leetcode.com/problems/two-sum/)** &nbsp; Given `[3, 2, 4]` and a target of `6`, which two indices would you return?
-
-<details>
-<summary>Reveal the answer and the trade-off</summary>
-
-**`[1, 2]`** because the values at those indices are 2 and 4. The first 3 needs another 3 at a different index.
-
-| Approach | Time | Extra space |
-| --- | --- | --- |
-| Check every pair with two loops | O(n²) | O(1) |
-| Look up the missing value in a hash map before storing the current index | O(n) on average | O(n) |
-
-</details>
-
 ## Work with me
 
-I'm open to software development internships and entry-level roles, especially in Java backend development and applied AI.
+Interested in my Java or document search projects? I’d be happy to walk through the code and discuss the design decisions.
 
 **[Email me about a role](mailto:saimkhanniyazi2005@gmail.com?subject=Software%20development%20opportunity)** · [Explore all projects](https://github.com/saimkhanniyazi2005-ops?tab=repositories) · [LeetCode](https://leetcode.com/u/KbOKLrWMhC/)
 
