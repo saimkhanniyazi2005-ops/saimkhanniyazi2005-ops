@@ -75,4 +75,5 @@ jobs:
             if [[ "$(git hash-object activity.svg)" == "$sha" ]]; then exit 0; fi
             args+=(-f sha="$sha")
           fi
-          gh api -X PUT "$endpoint" -f message="Refresh public contribution calendar" -f content="$(base64 -w0 activity.svg)" "${args[@]}" --silent
+          base64 -w0 activity.svg > activity.b64
+          gh api -X PUT "$endpoint" -f message="Refresh public contribution calendar" -F content=@activity.b64 "${args[@]}" --silent
