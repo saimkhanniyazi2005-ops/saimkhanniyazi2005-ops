@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="164" viewBox="0 0 1080 164"><title>LeetCode problems solved by difficulty</title><rect width="1080" height="164" rx="20" fill="#0d1b2c"/>
+<text x="40" y="76" fill="#f9fafc" font-family="Arial,sans-serif" font-size="34" font-weight="600">LeetCode</text>
+<text x="40" y="111" fill="#a8c1dc" font-family="Arial,sans-serif" font-size="21" font-weight="600">@KbOKLrWMhC</text>
+<path d="M296 38v88" stroke="#304256"/>
+<text x="330" y="79" fill="#eaf3ff" font-family="Arial,sans-serif" font-size="42" font-weight="600">2</text>
+<text x="330" y="115" fill="#bfd3e9" font-family="Arial,sans-serif" font-size="22" font-weight="600">Solved</text>
+<path d="M486 38v88" stroke="#304256"/>
+<text x="520" y="79" fill="#62e6cb" font-family="Arial,sans-serif" font-size="42" font-weight="600">2</text>
+<text x="520" y="115" fill="#bfd3e9" font-family="Arial,sans-serif" font-size="22" font-weight="600">Easy</text>
+<path d="M676 38v88" stroke="#304256"/>
+<text x="710" y="79" fill="#ffc36d" font-family="Arial,sans-serif" font-size="42" font-weight="600">0</text>
+<text x="710" y="115" fill="#bfd3e9" font-family="Arial,sans-serif" font-size="22" font-weight="600">Medium</text>
+<path d="M866 38v88" stroke="#304256"/>
+<text x="900" y="79" fill="#ff8897" font-family="Arial,sans-serif" font-size="42" font-weight="600">0</text>
+<text x="900" y="115" fill="#bfd3e9" font-family="Arial,sans-serif" font-size="22" font-weight="600">Hard</text>
+</svg>
