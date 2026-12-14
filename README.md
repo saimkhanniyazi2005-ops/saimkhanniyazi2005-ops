@@ -1,18 +1,90 @@
-# Hi there, I'm Saim Khan 👋
+![Saim Khan — Computer Engineering, Wardha, India. Routes to four projects.](./assets/project-routes.svg)
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=saimkhanniyazi2005-ops&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+<p align="center">
+  <a href="https://github.com/saimkhanniyazi2005-ops/DocuMind-AI"><b>01 · Search</b></a> &nbsp; / &nbsp;
+  <a href="https://github.com/saimkhanniyazi2005-ops/three-tier-student-management-system"><b>02 · Campus</b></a> &nbsp; / &nbsp;
+  <a href="https://github.com/saimkhanniyazi2005-ops/dragon-of-north"><b>03 · Sessions</b></a> &nbsp; / &nbsp;
+  <a href="https://github.com/saimkhanniyazi2005-ops/CloudSage-AI"><b>04 · Cloud</b></a>
 </p>
 
-### 🚀 About Me
-- 🎓 Computer Engineering Student passionate about Software Engineering & Artificial Intelligence.
-- 🤖 Building AI applications with **RAG**, **Large Language Models**, and **Full-Stack Web Architectures**.
-- 🛠️ Currently exploring Cloud Architecture, System Design, and Production AI workflows.
-- 📫 How to reach me: **saimkhanniyazi2005@gmail.com**
+I'm a final-year Computer Engineering student at **Bajaj Institute of Technology, Wardha**. I build tools for students and explore what happens behind the screen, from finding a paragraph in a college handbook to keeping a session active across devices.
 
----
+**[Email me](mailto:saimkhanniyazi2005@gmail.com)** · [Browse my repositories](https://github.com/saimkhanniyazi2005-ops?tab=repositories)
 
-### 💻 Tech Stack & Skills
+## A day on campus, in four projects
+
+Pick a question to see how each project works.
+
+<details open>
+<summary><b>01 &nbsp; 09:00 &nbsp; “Am I eligible for this placement drive?”</b></summary>
+
+### [DocuMind-AI](https://github.com/saimkhanniyazi2005-ops/DocuMind-AI) · Document search
+
+The answer might be buried in a PDF. DocuMind splits documents into passages and uses FastEmbed to represent their meaning as vectors. Qdrant finds passages relevant to the question, and a language model uses them to draft a reply.
+
+**What I'd test** · Can the assistant find a rule about “academic arrears” when a student asks about “backlogs”?
+
+`Python` `Streamlit` `FastEmbed` `Qdrant`
+
+</details>
+
+<details>
+<summary><b>02 &nbsp; 11:30 &nbsp; “Can I update a student record from two different tools?”</b></summary>
+
+### [CampusConnect](https://github.com/saimkhanniyazi2005-ops/three-tier-student-management-system) · Student management
+
+A React dashboard and an MCP server give users two ways to work with student records. Both use the same Express API, so the backend can apply the same validation rules to both.
+
+**What I'd test** · Update a record through an MCP tool, then open the dashboard and check that it shows the same change.
+
+`React` `Node.js` `Express` `MongoDB` `MCP`
+
+</details>
+
+<details>
+<summary><b>03 &nbsp; 14:00 &nbsp; “Which of my devices are still signed in?”</b></summary>
+
+### [Dragon of North](https://github.com/saimkhanniyazi2005-ops/dragon-of-north) · Authentication
+
+A login is only the start of a session. This project tracks sessions by device and rotates refresh tokens so a user can stay signed in as short-lived access tokens expire.
+
+**What I'd test** · Sign out on one device and check whether the other device can still access the account.
+
+`Java` `Spring Boot` `JWT`
+
+</details>
+
+<details>
+<summary><b>04 &nbsp; 17:30 &nbsp; “Where does tomorrow’s task list live?”</b></summary>
+
+### [CloudSage-AI](https://github.com/saimkhanniyazi2005-ops/CloudSage-AI) · Infrastructure as code
+
+A Cloudflare Worker serves the task app and its API. Workers KV stores the tasks. Terraform describes how the two connect so the deployment can be reproduced from version-controlled files.
+
+**What I'd test** · Redeploy the Worker and check that yesterday’s tasks are still there.
+
+`Terraform` `Cloudflare Workers` `Workers KV` `GitHub Actions`
+
+</details>
+
+## Java practice · One problem, two approaches
+
+**[Two Sum](https://leetcode.com/problems/two-sum/)** &nbsp; Given `[3, 2, 4]` and a target of `6`, which two indices would you return?
+
+<details>
+<summary>Reveal the answer and the trade-off</summary>
+
+**`[1, 2]`** because the values at those indices are 2 and 4. The first 3 needs another 3 at a different index.
+
+| Approach | Time | Extra space |
+| --- | --- | --- |
+| Check every pair with two loops | O(n²) | O(1) |
+| Look up the missing value in a hash map before storing the current index | O(n) on average | O(n) |
+
+</details>
+
+<details>
+<summary><b>Tools I work with</b></summary>
 
 **Languages & Frameworks:**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -33,20 +105,10 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
----
+</details>
 
-### 🌟 Featured Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **CloudSage-AI** | AI-powered document QA system using RAG & Large Language Models | Python, RAG, LLMs |
-| **DocuMind-AI** | Intelligent college document assistant powered by Claude AI & RAG | Python, Claude API, Vector DB |
-| **Dragon of North** | Production-grade authentication service with OTP-based login | Spring Boot, Java, JWT |
-| **3-Tier Student Management** | Full-stack robust web management platform | React, Node.js, Express, DB |
-
----
-
-### 📊 GitHub Analytics
+<details>
+<summary><b>GitHub activity</b></summary>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=saimkhanniyazi2005-ops&show_icons=true&theme=radical&hide_border=true" width="48%" />
@@ -55,4 +117,10 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=saimkhanniyazi2005-ops&theme=radical&hide_border=true" alt="GitHub Streak" />
+</p>
+
+</details>
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=saimkhanniyazi2005-ops&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
