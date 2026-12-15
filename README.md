@@ -8,8 +8,8 @@
 <p align="center">
   <a href="mailto:saimkhanniyazi2005@gmail.com?subject=Software%20development%20opportunity"><b>Contact me</b></a> &nbsp; · &nbsp;
   <a href="https://github.com/saimkhanniyazi2005-ops?tab=repositories">Repositories</a> &nbsp; · &nbsp;
-  <a href="https://leetcode.com/u/KbOKLrWMhC/">LeetCode</a> &nbsp; · &nbsp;
   <a href="#java-lab"><b>Try the Java lab</b></a> &nbsp; · &nbsp;
+  <a href="#leetcode-practice"><b>LeetCode progress</b></a> &nbsp; · &nbsp;
   <a href="#github-activity">Activity</a>
 </p>
 
@@ -195,11 +195,13 @@ Java arrays and hash maps → Spring Boot sessions → Document search
 
 </details>
 
-## LeetCode · Recent solutions
+## LeetCode practice
+
+My accepted problems on LeetCode, grouped by difficulty, with the three most recent below.
 
 [![LeetCode progress for KbOKLrWMhC by difficulty](./assets/leetcode.svg)](https://leetcode.com/u/KbOKLrWMhC/)
 
-<sub>[LeetCode profile](https://leetcode.com/u/KbOKLrWMhC/) · [Checks for updates every six hours](https://github.com/saimkhanniyazi2005-ops/saimkhanniyazi2005-ops/actions/workflows/leetcode.yml)</sub>
+<sub>[LeetCode profile](https://leetcode.com/u/KbOKLrWMhC/) · [Checks for updates every 30 minutes](https://github.com/saimkhanniyazi2005-ops/saimkhanniyazi2005-ops/actions/workflows/leetcode.yml)</sub>
 
 ## Work with me
 
