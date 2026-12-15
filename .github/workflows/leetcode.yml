@@ -2,7 +2,7 @@ name: LeetCode progress
 on:
   workflow_dispatch:
   schedule:
-    - cron: '43 */6 * * *'
+    - cron: '13,43 * * * *'
   push:
     branches: [main]
     paths: ['.github/workflows/leetcode.yml']
@@ -16,7 +16,7 @@ jobs:
       - name: Read public counts and validate before replacing the card
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error --max-time 25 -H 'Content-Type: application/json' -H 'Referer: https://leetcode.com/u/KbOKLrWMhC/' --data '{"query":"query($username:String!){recentAcSubmissionList(username:$username,limit:12){title titleSlug} matchedUser(username:$username){username submitStatsGlobal{acSubmissionNum{difficulty count}}}}","variables":{"username":"KbOKLrWMhC"}}' https://leetcode.com/graphql/ > stats.json
+          curl --retry 2 --retry-delay 3 --fail --silent --show-error --max-time 25 -H 'Content-Type: application/json' -H 'Referer: https://leetcode.com/u/KbOKLrWMhC/' --data '{"query":"query($username:String!){recentAcSubmissionList(username:$username,limit:12){title titleSlug} matchedUser(username:$username){username submitStatsGlobal{acSubmissionNum{difficulty count}}}}","variables":{"username":"KbOKLrWMhC"}}' https://leetcode.com/graphql/ > stats.json
           python3 - <<'PY' > leetcode.svg
           import json
           from html import escape
@@ -28,6 +28,8 @@ jobs:
           labels = ["All","Easy","Medium","Hard"]
           values = [stats[k] for k in labels]
           assert all(type(v) is int and v>=0 for v in values) and values[0]==sum(values[1:])
+          import sys
+          print("Verified totals:", values, file=sys.stderr)
           print('<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="350" viewBox="0 0 1080 350"><title>LeetCode problems solved by difficulty</title><rect width="1080" height="350" rx="20" fill="#0c1128"/>')
           def text(x,y,t,c,size):
               print(f'<text x="{x}" y="{y}" fill="{c}" font-family="Arial,sans-serif" font-size="{size}" font-weight="600">{t}</text>')
