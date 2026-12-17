@@ -2,10 +2,10 @@
 <text x="40" y="76" fill="#f9fafc" font-family="Arial,sans-serif" font-size="34" font-weight="600">LeetCode</text>
 <text x="40" y="111" fill="#a8c1dc" font-family="Arial,sans-serif" font-size="21" font-weight="600">@KbOKLrWMhC</text>
 <path d="M296 38v88" stroke="#304256"/>
-<text x="330" y="79" fill="#eaf3ff" font-family="Arial,sans-serif" font-size="42" font-weight="600">8</text>
+<text x="330" y="79" fill="#eaf3ff" font-family="Arial,sans-serif" font-size="42" font-weight="600">9</text>
 <text x="330" y="115" fill="#bfd3e9" font-family="Arial,sans-serif" font-size="22" font-weight="600">Solved</text>
 <path d="M486 38v88" stroke="#304256"/>
-<text x="520" y="79" fill="#62e6cb" font-family="Arial,sans-serif" font-size="42" font-weight="600">8</text>
+<text x="520" y="79" fill="#62e6cb" font-family="Arial,sans-serif" font-size="42" font-weight="600">9</text>
 <text x="520" y="115" fill="#bfd3e9" font-family="Arial,sans-serif" font-size="22" font-weight="600">Easy</text>
 <path d="M676 38v88" stroke="#304256"/>
 <text x="710" y="79" fill="#ffc36d" font-family="Arial,sans-serif" font-size="42" font-weight="600">0</text>
@@ -14,7 +14,7 @@
 <text x="900" y="79" fill="#ff8897" font-family="Arial,sans-serif" font-size="42" font-weight="600">0</text>
 <text x="900" y="115" fill="#bfd3e9" font-family="Arial,sans-serif" font-size="22" font-weight="600">Hard</text>
 <text x="40" y="175" fill="#a59afc" font-family="Arial,sans-serif" font-size="17" font-weight="600">RECENTLY ACCEPTED</text>
-<text x="40" y="219" fill="#cbe8ff" font-family="Arial,sans-serif" font-size="22" font-weight="600">✓   Subtract the Product and Sum of Digits of an Integer</text>
-<text x="40" y="263" fill="#cbe8ff" font-family="Arial,sans-serif" font-size="22" font-weight="600">✓   Defanging an IP Address</text>
-<text x="40" y="307" fill="#cbe8ff" font-family="Arial,sans-serif" font-size="22" font-weight="600">✓   Convert the Temperature</text>
+<text x="40" y="219" fill="#cbe8ff" font-family="Arial,sans-serif" font-size="22" font-weight="600">✓   Count the Digits That Divide a Number</text>
+<text x="40" y="263" fill="#cbe8ff" font-family="Arial,sans-serif" font-size="22" font-weight="600">✓   Subtract the Product and Sum of Digits of an Integer</text>
+<text x="40" y="307" fill="#cbe8ff" font-family="Arial,sans-serif" font-size="22" font-weight="600">✓   Defanging an IP Address</text>
 </svg>
