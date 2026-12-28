@@ -13,6 +13,16 @@
   <a href="#github-activity">Activity</a>
 </p>
 
+## Featured project · [TaskFlow](https://github.com/saimkhanniyazi2005-ops/TaskFlow-Todo-App)
+
+I built TaskFlow to plan assignments and study sessions. I can sort tasks by priority, spot overdue work and start a 25-minute focus timer. Tasks stay in the browser’s local storage, so there’s no sign-up.
+
+[![TaskFlow desktop dashboard with task lists and priorities](https://raw.githubusercontent.com/saimkhanniyazi2005-ops/TaskFlow-Todo-App/main/screenshots/taskflow-desktop.png)](https://github.com/saimkhanniyazi2005-ops/TaskFlow-Todo-App)
+
+**HTML · CSS · JavaScript · Playwright**
+
+[View source](https://github.com/saimkhanniyazi2005-ops/TaskFlow-Todo-App) · [See the mobile layout](https://github.com/saimkhanniyazi2005-ops/TaskFlow-Todo-App/blob/main/screenshots/taskflow-mobile.png) · [Explore the 7 Playwright tests](https://github.com/saimkhanniyazi2005-ops/TaskFlow-Todo-App/blob/main/tests/todo.spec.js)
+
 ## A day on campus, in four projects
 
 | [![DocuMind-AI · Search college handbooks](./assets/campus-1.svg)](https://github.com/saimkhanniyazi2005-ops/DocuMind-AI) | [![CampusConnect · Manage student records](./assets/campus-2.svg)](https://github.com/saimkhanniyazi2005-ops/three-tier-student-management-system) |
